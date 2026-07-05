@@ -1,0 +1,12 @@
+.env
+.env.local
+node_modules/
+dist/
+build/
+.vite/
+*.log
+.git
+.gitignore
+Dockerfile
+.dockerignore
+README.md
