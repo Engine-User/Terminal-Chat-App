@@ -1,10 +1,11 @@
-# Full-Stack Chatbot
+# AI-Terminal-Chatbot
+<img width="940" height="208" alt="image" src="https://github.com/user-attachments/assets/74790e49-549d-4730-bf9a-23549deb1d2e" />
 
 A privacy-first, multi-user chat app built with **FastAPI + React + Groq**. It streams LLM responses in real time, persists conversation history, and is architected for easy extension into RAG and vector-store workflows.
 
 ---
 
-## ✨ What Makes It Good?
+## What Makes It Good?
 
 | Feature | Why It Matters |
 |---------|----------------|
@@ -18,7 +19,7 @@ A privacy-first, multi-user chat app built with **FastAPI + React + Groq**. It s
 
 ---
 
-## 🚀 Quick Start
+## Quick Start
 
 **Prerequisites:** Python 3.11+, Node.js 18+, a [Groq API key](https://console.groq.com).
 
@@ -35,6 +36,7 @@ cd Chatbot
 ```
 
 Open [http://localhost:5173](http://localhost:5173).
+<img width="940" height="443" alt="image" src="https://github.com/user-attachments/assets/1a47c27a-f37e-456a-8911-f615fc1f6c36" />
 
 ### Manual alternative
 
@@ -85,10 +87,11 @@ docker compose up --build
 | `GET` | `/chat/{session_id}/history` | Load messages |
 | `POST` | `/chat/{session_id}/stream` | Send message, stream SSE response |
 | `DELETE` | `/chat/{session_id}` | Clear conversation |
+<img width="940" height="391" alt="image" src="https://github.com/user-attachments/assets/682fd3c8-16c3-468b-945c-1740e9214503" />
 
 ---
 
-## 🏗️ Project Structure
+## Project Structure
 
 ```
 Chatbot/
@@ -115,7 +118,7 @@ Chatbot/
 
 ---
 
-## 🛡️ Privacy & Data
+## Privacy & Data
 
 - **Closed system**: Chats are stored locally in your own SQLite database.
 - **No data leakage**: Messages are sent only to Groq for inference; they are not used to train or improve models.
@@ -123,7 +126,7 @@ Chatbot/
 
 ---
 
-## 🔮 Extending the App
+## Extending the App
 
 The modular structure makes it easy to add:
 
