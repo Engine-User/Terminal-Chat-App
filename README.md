@@ -12,7 +12,7 @@ A privacy-first, multi-user chat app built with **FastAPI + React + Groq**. It s
 | **Super-fast inference** | Powered by [Groq](https://groq.com) — sub-second token generation across a wide range of Llama and open models. |
 | **Multi-user, multi-session** | Switch between users and conversations for different use cases; UUID-based sessions keep everything isolated. |
 | **Real-time streaming** | Server-Sent Events (SSE) deliver assistant responses word-by-word, no polling needed. |
-| **Persistent history** | Every message is saved locally in SQLite via SQLAlchemy — durable, portable, and easy to back up. |
+| **Persistent history** | Every message is saved locally in SQLite via SQLAlchemy — durable, portable, and easy to backup. |
 | **Privacy by design** | Only API calls leave the machine. No chat data is fed back to Groq or any third party for training. |
 | **RAG / Vector-ready** | Clean service layer and schema make it straightforward to plug in embeddings and a vector DB later. |
 | **Docker + cloud ready** | One-command Docker deployment and Terraform scaffolding for GCP. |
